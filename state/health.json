@@ -9,35 +9,35 @@
   },
   "adzuna": {
     "best_count": 30,
-    "consecutive_error": 1,
+    "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 0,
-    "last_error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/in/search/1?app_id=9eb31906&app_key=490cc165401bb17e2843ddeea10691a6&results_per_page=30&max_days_old=7&sort_by=date&content-type=application%2Fjson'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-    "last_success_at": "2026-12-21T20:51:14.473408+00:00"
+    "last_count": 30,
+    "last_error": null,
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "adzuna-public": {
     "best_count": 30,
-    "consecutive_error": 1,
+    "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 0,
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.adzuna.com/v1/api/jobs/in/search/1?app_id=9eb31906&app_key=490cc165401bb17e2843ddeea10691a6&results_per_page=30&max_days_old=21&sort_by=date&content-type=application%2Fjson&what_or=bank+recruitment+probationary+officer+clerk+government+public+sector+undertaking+railway+defence+PSU+nationalised'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-    "last_success_at": "2026-12-21T20:51:14.473408+00:00"
+    "last_count": 30,
+    "last_error": null,
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "arbeitnow": {
     "best_count": 321,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 268,
+    "last_count": 287,
     "last_error": null,
-    "last_success_at": "2026-12-22T11:01:07.861078+00:00"
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "cochin": {
     "best_count": 13,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 3,
+    "last_count": 2,
     "last_error": null,
-    "last_success_at": "2026-12-22T11:01:07.861078+00:00"
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "esic": {
     "best_count": 0,
@@ -53,19 +53,19 @@
     "consecutive_zero": 0,
     "last_count": 6,
     "last_error": null,
-    "last_success_at": "2026-12-22T11:01:07.861078+00:00"
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "remoteok": {
     "best_count": 100,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 95,
+    "last_count": 94,
     "last_error": null,
-    "last_success_at": "2026-12-22T11:01:07.861078+00:00"
+    "last_success_at": "2026-12-22T18:48:46.798113+00:00"
   },
   "ssc": {
     "best_count": 3,
-    "consecutive_error": 10,
+    "consecutive_error": 11,
     "consecutive_zero": 0,
     "last_count": 0,
     "last_error": "ConnectTimeout: timed out",
