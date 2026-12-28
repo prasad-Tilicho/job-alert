@@ -13,7 +13,7 @@
     "consecutive_zero": 0,
     "last_count": 30,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "adzuna-public": {
     "best_count": 30,
@@ -21,23 +21,23 @@
     "consecutive_zero": 0,
     "last_count": 30,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "arbeitnow": {
     "best_count": 321,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 294,
+    "last_count": 289,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "cochin": {
     "best_count": 13,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 1,
+    "last_count": 2,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "esic": {
     "best_count": 0,
@@ -53,19 +53,19 @@
     "consecutive_zero": 0,
     "last_count": 6,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "remoteok": {
     "best_count": 100,
     "consecutive_error": 0,
     "consecutive_zero": 0,
-    "last_count": 96,
+    "last_count": 95,
     "last_error": null,
-    "last_success_at": "2026-12-27T17:49:36.900863+00:00"
+    "last_success_at": "2026-12-28T12:50:23.524892+00:00"
   },
   "ssc": {
     "best_count": 3,
-    "consecutive_error": 21,
+    "consecutive_error": 22,
     "consecutive_zero": 0,
     "last_count": 0,
     "last_error": "ConnectTimeout: timed out",
